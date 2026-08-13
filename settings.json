@@ -3,6 +3,6 @@
   "baseURL": "/filebrowser",
   "address": "",
   "log": "stdout",
-  "database": "/database/filebrowser.db",
+  "database": "/db/filebrowser.db",
   "root": "/data"
 }
